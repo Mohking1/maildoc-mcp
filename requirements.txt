@@ -1,0 +1,15 @@
+pydantic
+httpx
+
+# Core email tools
+imap-tools
+dotenv
+python-multipart
+
+# PDF Handling
+PyMuPDF
+
+# MCP & API
+mcp
+fastapi
+uvicorn
